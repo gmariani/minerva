@@ -1,0 +1,18 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 5
+    groups:
+      # Bundle all security fixes into a single PR
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      # Bundle routine version bumps into a single PR
+      all-dependencies:
+        applies-to: version-updates
+        patterns:
+          - "*"
