@@ -32,22 +32,22 @@
         "last 3 iOS versions"
     ],
     "dependencies": {
-        "pako": "^2.1.0",
+        "pako": "^3.0.3",
         "react": "^19.2.9",
         "react-dom": "^19.2.9"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@types/pako": "^2.0.4",
+        "@types/pako": "^3.0.0",
         "@types/react": "^19.2.18",
         "@types/react-dom": "^19.2.7",
         "@vitejs/plugin-react": "^6.1.2",
         "eslint": "^10.13.0",
         "eslint-plugin-react-hooks": "^7.1.1",
         "globals": "^17.12.0",
-        "typescript": "^6.0.3",
-        "typescript-eslint": "^8.71.2",
-        "vite": "8.3.4"
+        "typescript": "^7.0.2",
+        "typescript-eslint": "^8.74.0",
+        "vite": "8.4.1"
     },
     "engines": {
         "node": "^20.19.0 || >=22.12.0"
